@@ -4,7 +4,7 @@ name: Hello World CI
 # Trigger workflow on push and pull requests
 on:
   push:
-    branches: [main]
+    branches: none
   pull_request:
     branches: [main]
 
