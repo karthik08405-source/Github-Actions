@@ -3,10 +3,11 @@ name: Hello World CI
 
 # Trigger workflow on push and pull requests
 on:
-  push:
-    branches: none
-  pull_request:
-    branches: [main]
+   workflow_dispatch:
+  #push:
+    #branches: none
+  #pull_request:
+    #branches: [main]
 
 jobs:
   build:
